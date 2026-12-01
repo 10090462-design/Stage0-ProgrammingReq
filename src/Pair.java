@@ -64,6 +64,7 @@ void main() {
     // Create a Pair of String and Integer (Pair<String, Integer>) with the values "Robot" and 254.
     // Print the first value and the second value separated by a space using getFirst() and getSecond().
     Pair<String, Integer> Pair = new Pair<>("Robot", 254);
+    System.out.println(Pair.getFirst() + " " + Pair.getSecond());
 
     // Create a List of Strings (`List<String>`) named `subsystems` using `new ArrayList<>()`.
     // Add the strings "Drivetrain", "Intake", and "Shooter" to `subsystems`.

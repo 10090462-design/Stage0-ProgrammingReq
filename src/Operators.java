@@ -46,7 +46,7 @@ void main() {
     // from 0 to 360, using an arithmetic operator, and store this value in a
     // variable `normalizedAngle`. Then print the value of `normalizedAngle`.
     int rawEncoderDegrees = 560;
-    int normalizedAngle = 560 - 360;
+    int normalizedAngle = rawEncoderDegrees - 360;
     System.out.println(normalizedAngle);
 
     // Using only the increment operator, add 1 to the `timer` variable below.
