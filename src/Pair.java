@@ -60,6 +60,8 @@ void main() {
     // Print the result of calling `distanceMillimeters()` on both sensors.
     IntakeSensor beamBreak = new BeamBreak();
     IntakeSensor laserCAN = new LaserCAN();
+    System.out.println(beamBreak.distanceMillimeters());
+    System.out.println(laserCAN.distanceMillimeters());
 
     // Create a Pair of String and Integer (Pair<String, Integer>) with the values "Robot" and 254.
     // Print the first value and the second value separated by a space using getFirst() and getSecond().
