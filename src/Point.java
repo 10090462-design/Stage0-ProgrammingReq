@@ -67,10 +67,10 @@ System.out.println(pointTwo.getY());
         if (pointOne.getY() == 0){
             System.out.println("p1 origin");
         } else {
-            System.out.println("p1 x-axis");
+            System.out.println("p1 y-axis");
         }
     } else if (pointOne.getY() == 0) {
-        System.out.println("p1 y-axis");
+        System.out.println("p1 x-axis");
     }
 
     /* Point Two */
@@ -79,10 +79,10 @@ System.out.println(pointTwo.getY());
         if (pointTwo.getY() == 0){
             System.out.println("p2 origin");
         } else {
-            System.out.println("p2 x-axis");
+            System.out.println("p2 y-axis");
         }
     } else if (pointTwo.getY() == 0) {
-        System.out.println("p2 y-axis");
+        System.out.println("p2 x-axis");
     }
     // Lastly, print "p1 equals p2!" if `pointOne` and `pointTwo`'s x- and y-
     // coordinates are equal, and "p1 does not equal p2" otherwise. After
@@ -91,8 +91,10 @@ System.out.println(pointTwo.getY());
     // HINT: You might find it convenient to assign the result of the equality
     // check to a variable first, such as `pointsEqual`, then check the boolean
     // value of that in conditional statements.
-    if (pointOne.getX() == pointTwo.getX()){
-        if (pointOne.getY() == pointTwo.getY()){
+    boolean xEqual = (pointOne.getX() == pointTwo.getX());
+    boolean yEqual = (pointOne.getY() == pointTwo.getY());
+    if (xEqual){
+        if (yEqual){
             System.out.println("p1 equals p2");
     }
     }
